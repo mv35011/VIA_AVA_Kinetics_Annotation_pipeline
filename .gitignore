@@ -1,0 +1,4 @@
+.venv
+proposal_generation/outputs
+proposal_generation/uploads
+proposal_generation/rf-detr-medium.pth
